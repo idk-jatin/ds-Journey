@@ -4,6 +4,6 @@ It contains experiments, rough work, and draft projects while I learn and improv
 
 
 ## Purpose
-- Explore datasets and test ideas.  
+- Explore datasets and test ideas
 - Practice Python, Pandas, NumPy, visualization, and ML  
-- Draft projects before moving them to a public showcase repository.
+- Draft projects before moving them to a public showcase repository
