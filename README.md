@@ -1,7 +1,7 @@
 # Data Science Journey
-
 This repository is my practice space for data science.  
 It contains experiments, rough work, and draft projects while I learn and improve.
+
 
 ## Purpose
 - Explore datasets and test ideas.  
